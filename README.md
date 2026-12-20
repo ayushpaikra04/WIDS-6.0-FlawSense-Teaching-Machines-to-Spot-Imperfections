@@ -1,9 +1,12 @@
 # FlawSense | Teaching Machines to Spot Imperfections
 
-WiDS guided project Â· Five weeks Â· 10 hours per week
+WiDS guided project · Five weeks · 10 hours per week
 
-FlawSense uses computer vision to inspect magnetic tile photos for cracks and blowholes. In Week 1, you will learn to load, inspect, and process images with Python, NumPy, and OpenCV.
+FlawSense uses computer vision to inspect magnetic tile photos for cracks and blowholes.
 
-**Start here â†’ [Week 1 learning guide](Week-01/README.md)**
+## Learning guides
 
-The Week 1 folder includes video links, an original guided notebook, synthetic practice images, a runnable example, and a starter assignment.
+- [Week 1 | Python, NumPy, and OpenCV](Week-01/README.md) — Learn to load, inspect, and process images.
+- [Week 2 | Machine Learning Fundamentals](Week-02/README.md) — Explore labeled data, train a simple classifier, and evaluate its predictions.
+
+Each week's folder includes video links, a guided notebook, a runnable example, practice data, and a starter assignment.
